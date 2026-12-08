@@ -67,7 +67,6 @@ cask 'copilot-cli'
 # Apps
 cask 'alfred'
 cask 'meetingbar'
-cask 'setapp'
 cask 'maccy'
 cask 'telegram'
 cask 'warp'
@@ -90,6 +89,7 @@ cask 'karabiner-elements'
 cask 'mimestream'
 cask 'gcloud-cli'
 cask 'handy'
+cask 'homebrew-app'
 
 # Bartender substitute
 cask 'thaw'
