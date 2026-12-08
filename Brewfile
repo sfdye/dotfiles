@@ -33,7 +33,6 @@ brew 'ipython'
 brew 'asc'
 brew 'cocoapods'
 brew 'xcodegen'
-brew 'watchman'
 
 # Useful cli
 brew 'tree'
