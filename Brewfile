@@ -29,6 +29,11 @@ brew 'go'
 brew 'go-task'
 brew 'ipython'
 
+# iOS dev
+brew 'asc'
+brew 'cocoapods'
+brew 'xcodegen'
+
 # Useful cli
 brew 'tree'
 brew 'bat'
@@ -46,6 +51,8 @@ brew 'atuin'
 brew 'git-interactive-rebase-tool'
 brew 'git-cliff'
 brew 'mas'
+brew 'cloudflared'
+brew 'watch'
 
 # Kubernetes
 cask 'docker-desktop'
@@ -60,7 +67,6 @@ cask 'copilot-cli'
 # Apps
 cask 'alfred'
 cask 'meetingbar'
-cask 'setapp'
 cask 'maccy'
 cask 'telegram'
 cask 'warp'
@@ -68,6 +74,7 @@ cask 'slack'
 cask 'visual-studio-code'
 cask 'iina'
 cask 'appcleaner'
+cask 'pearcleaner'
 cask 'whatsapp'
 cask 'google-drive'
 cask 'rocket'
@@ -82,14 +89,20 @@ cask 'karabiner-elements'
 cask 'mimestream'
 cask 'gcloud-cli'
 cask 'handy'
+cask 'homebrew-app'
+cask 'shottr'
+cask 'daisydisk'
+cask 'clop'
+cask 'notion-calendar'
+cask 'atext'
+cask 'multitouch'
 
 # Bartender substitute
-cask 'jordanbaird-ice'
+cask 'thaw'
 
 # Fonts
 cask 'font-fira-code'
 cask 'font-hack-nerd-font'
-cask 'font-google-sans-code'
 
 # Quick Look Plugins
 cask 'qlmarkdown'
