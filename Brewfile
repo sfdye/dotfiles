@@ -90,6 +90,12 @@ cask 'mimestream'
 cask 'gcloud-cli'
 cask 'handy'
 cask 'homebrew-app'
+cask 'shottr'
+cask 'daisydisk'
+cask 'clop'
+cask 'notion-calendar'
+cask 'atext'
+cask 'multitouch'
 
 # Bartender substitute
 cask 'thaw'
