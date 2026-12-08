@@ -47,6 +47,22 @@ $ZSH/macos/set-defaults.sh
 # Install homebrew
 $ZSH/homebrew/install.sh 2>&1
 
+# A newly installed Homebrew is not necessarily on the current shell's PATH.
+if ! command -v brew >/dev/null 2>&1; then
+	for brew_bin in /opt/homebrew/bin /usr/local/bin /home/linuxbrew/.linuxbrew/bin; do
+		if [ -x "$brew_bin/brew" ]; then
+			PATH="$brew_bin:$PATH"
+			export PATH
+			break
+		fi
+	done
+fi
+
+if ! command -v brew >/dev/null 2>&1; then
+	echo "Homebrew was not found after installation." >&2
+	exit 1
+fi
+
 # Upgrade homebrew
 echo "› brew update"
 brew update
