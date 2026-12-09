@@ -90,7 +90,7 @@ cask 'shottr'
 cask 'daisydisk'
 cask 'clop'
 cask 'notion-calendar'
-cask 'atext'
+cask 'rocket-typist'
 cask 'multitouch'
 
 # Bartender substitute
