@@ -33,7 +33,7 @@ done
 # (compaudit + compdump) costs over a second
 autoload -U +X compinit
 compdump_file="${ZDOTDIR:-$HOME}/.zcompdump"
-if [[ -n $compdump_file(#qN.mh+24) ]]; then
+if [[ ! -e $compdump_file || -n $compdump_file(#qN.mh+24) ]]; then
   compinit -d $compdump_file
 else
   compinit -C -d $compdump_file
@@ -147,8 +147,3 @@ if command -v bun &> /dev/null; then
   export PATH="$BUN_INSTALL/bin:$PATH"
 fi
 
-# The following lines have been added by Docker Desktop to enable Docker CLI completions.
-fpath=($HOME/.docker/completions $fpath)
-autoload -Uz compinit
-(( ${+_comps[docker]} )) || compinit
-# End of Docker CLI completions
