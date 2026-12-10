@@ -6,13 +6,21 @@ set -e
 
 cd "$(dirname $0)"/..
 
-# Run Homebrew through the Brewfile
+# Topic installers run first and one failure doesn't abort the rest: with
+# brew bundle first under set -e, a single bad cask (e.g. gcloud-cli behind
+# the corp proxy) silently skipped every install.sh.
+status=0
+while read installer ; do
+  echo "› ${installer}"
+  sh -c "${installer}" || { echo "  FAILED: ${installer}" ; status=1 ; }
+done < <(find . -name install.sh)
+
+# Run Homebrew through the Brewfile (non-fatal, same reason)
 echo "› brew bundle"
-brew bundle
+brew bundle || { echo "  brew bundle: one or more dependencies failed" ; status=1 ; }
 
 # Install Mac App Store apps from mas-cli
 # You may need to manually log in to MAS first
-cat mas_apps.txt | xargs mas install
+cat mas_apps.txt | xargs mas install || { echo "  mas: one or more apps failed" ; status=1 ; }
 
-# find the installers and run them iteratively
-find . -name install.sh | while read installer ; do sh -c "${installer}" ; done
+exit $status
