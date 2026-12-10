@@ -87,7 +87,6 @@ cask 'homebrew-app'
 cask 'shottr'
 cask 'daisydisk'
 cask 'clop'
-cask 'notion-calendar'
 cask 'rocket-typist'
 cask 'multitouch'
 
